@@ -6,4 +6,6 @@ use App\Http\Controllers\UserController;
 
 Route::get('/', [UserController::class,'users']);
 
+
+
 Route::post('/', [UserController::class,'comments']);
